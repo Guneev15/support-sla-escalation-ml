@@ -1,5 +1,8 @@
 # SaaS Support Ticket SLA Breach & Engineering Escalation Early-Warning System
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://support-sla-escalat-effv4hdnmkg68hb9tqkn4n.streamlit.app/)
+**Live Demo:** https://support-sla-escalat-effv4hdnmkg68hb9tqkn4n.streamlit.app/
+
 An end-to-end imbalanced tabular machine learning and SHAP explainability system that predicts B2B SaaS support ticket SLA breaches and engineering escalations **strictly at ticket creation time** (zero target leakage).
 
 ---
