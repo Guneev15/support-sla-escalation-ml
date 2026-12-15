@@ -1,12 +1,12 @@
-# Interview & Portfolio Defense Guide — Support SLA Escalation ML
+# Interview Guide — Support Ticket Escalation Predictor
 
-Use this guide to walk recruiters and hiring managers through every modeling, operational, and engineering decision in `support-sla-escalation-ml`.
+Use this guide to walk through every modeling, operational, and engineering decision in `support-sla-escalation-ml`.
 
 ---
 
-## 60-Second Executive Pitch
+## 60-Second Pitch
 
-> "I built an early-warning triage system for B2B SaaS support operations that predicts SLA breaches and engineering escalations **at the moment a ticket is created**, where the positive rate is **14.50%**.
+> "I built a Support Ticket Escalation Predictor for B2B SaaS support operations that flags SLA breaches and engineering escalations **at the moment a ticket is created**, where the positive rate is **14.50%**.
 > Using strictly intake-time features to prevent target leakage, I trained an imbalance-weighted **XGBoost** classifier (`scale_pos_weight = 5.897`) inside a `scikit-learn` `ColumnTransformer` pipeline. On a held-out test set of **2,400 tickets**, XGBoost outperformed a balanced Logistic Regression baseline by **+0.0713 PR-AUC** (`0.5387` vs `0.4674`) and achieved **52.50% Precision@Top-15%** (`3.62x` lift over base rate). Finally, I built an interactive **Streamlit + Plotly** dashboard with a decision-threshold simulator and per-ticket **SHAP** waterfall explanations so on-call engineers immediately see *why* a ticket was flagged."
 
 ---

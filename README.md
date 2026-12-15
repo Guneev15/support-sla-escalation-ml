@@ -1,17 +1,17 @@
-# SaaS Support Ticket SLA Breach & Engineering Escalation Early-Warning System
+# Support Ticket Escalation Predictor
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://support-sla-escalat-effv4hdnmkg68hb9tqkn4n.streamlit.app/)
 **Live Demo:** https://support-sla-escalat-effv4hdnmkg68hb9tqkn4n.streamlit.app/
 
-An end-to-end imbalanced tabular machine learning and SHAP explainability system that predicts B2B SaaS support ticket SLA breaches and engineering escalations **strictly at ticket creation time** (zero target leakage).
+An end-to-end imbalanced tabular machine learning and SHAP explainability project that predicts B2B SaaS support ticket SLA breaches and engineering escalations **strictly at ticket creation time** (zero target leakage).
 
 ---
 
 ## Business Problem
 
-In B2B SaaS support operations, only **14.50%** of incoming tickets breach their SLA or require Level-3 engineering escalation—yet those minority incidents drive disproportionate Enterprise churn and on-call burnout.
+In B2B SaaS support operations, only **14.50%** of incoming tickets breach their SLA or require Level-3 engineering escalation—yet those minority incidents drive disproportionate Enterprise churn and on-call workload.
 
-This system scores every ticket at intake so triage leads can proactively route high-risk incidents before an SLA timer expires, backed by exact per-ticket **SHAP** explanations.
+This predictor scores every ticket at intake so triage leads can route high-risk incidents before an SLA timer expires, backed by exact per-ticket **SHAP** explanations.
 
 ---
 
@@ -41,7 +41,7 @@ This system scores every ticket at intake so triage leads can proactively route 
 
 ```text
 support-sla-escalation-ml/
-├── .streamlit/config.toml      # Dark slate executive theme
+├── .streamlit/config.toml      # Light minimalist theme
 ├── artifacts/
 │   ├── metrics.json            # Evaluation metrics, threshold sweep, PR curves, SHAP summary
 │   └── model_bundle.joblib     # Trained LR baseline, XGBoost preprocessor + model, metadata
@@ -55,8 +55,8 @@ support-sla-escalation-ml/
 │   └── model.py                # Training, evaluation, threshold sweep, explain_single_ticket()
 ├── tests/
 │   └── test_core.py            # Unit tests (determinism, zero leakage, metrics, SHAP additivity)
-├── app.py                      # 4-tab Streamlit + Plotly executive triage & SHAP dashboard
-├── INTERVIEW_GUIDE.md          # Senior DS interview talking points & deep-dive Q&A
+├── app.py                      # 4-view Streamlit + Plotly dashboard
+├── INTERVIEW_GUIDE.md          # Interview talking points & deep-dive Q&A
 └── requirements.txt
 ```
 
@@ -76,6 +76,6 @@ python -m src.model
 # 3. Run unit tests
 python -m unittest discover -s tests -v
 
-# 4. Launch interactive dashboard
+# 4. Launch dashboard
 streamlit run app.py
 ```
